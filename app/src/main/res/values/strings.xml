@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">ParkInfo</string>
+    <string name="start">Start</string>
+    <string name="addressLabel">Address:</string>
+    <string name="addressInfo">Example Address</string>
+    <string name="hoursLabel">Hours:</string>
+    <string name="hoursInfo">Example Hours</string>
+    <string name="weatherLabel">Current Weather:</string>
+    <string name="weatherInfo">Example Weather</string>
+    <string name="ratingLabel">Rating and Reviews</string>
+    <string name="parkName">Example Park</string>
+    <string name="search_placeholder">Search a place</string>
+    <string name="search_icon">Search Icon</string>
+    <string name="clear_search">Clear Search</string>
+
+    <string name="MAP_API_KEY"> // ADD your own API Here // </string>
+</resources>
